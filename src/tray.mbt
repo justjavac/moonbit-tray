@@ -5,6 +5,7 @@
 /// active, including whether the tray is currently visible, which tooltip is
 /// being shown, and which icon path was last requested. The underlying native
 /// resources are released by calling `destroy()`.
+#warnings("-pub_struct_all_private")
 pub struct Tray {
   priv mut handle : Int64
   priv mut native : Bool
